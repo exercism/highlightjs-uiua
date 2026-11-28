@@ -1,6 +1,6 @@
 {
   "name": "@exercism/highlightjs-uiua",
-  "version": "0.0.4",
+  "version": "1.0.0",
   "description": "Uiua language support for Highlight.js",
   "author": {
     "name": "Erik Schierboom",

@@ -1,6 +1,6 @@
 {
   "name": "@exercism/highlightjs-uiua",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Uiua language support for Highlight.js",
   "author": {
     "name": "Erik Schierboom",
@@ -26,5 +26,9 @@
   },
   "peerDependencies": {
     "typescript": "^5.4.5"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/exercism/highlightjs-uiua.git"
   }
 }
